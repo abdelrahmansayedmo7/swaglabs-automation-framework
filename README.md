@@ -166,7 +166,7 @@ https://github.com/user-attachments/assets/9e406857-973e-4104-a01f-e9f36d8f9aca
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Abdelrahman Sayed**
 
